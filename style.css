@@ -1,0 +1,283 @@
+.btn_task1{
+    font-size: 15px;
+    height: 50px;
+    width: 250px;
+    color: green;
+    background-color: aquamarine;
+}
+
+.btn_task1:hover{
+    color:yellow;
+    background-color: plum;
+    transition: all  2s ease-out;
+}
+
+.text_task2{
+    width: 350px;
+    height: auto;
+    transition: width 1s linear 0.5s;
+}
+.text_task2:hover{
+    width: 900px;
+    height: auto;
+}
+
+.block_task3{
+    position: relative;
+    top: 10px;
+    left: 50px;
+    width: 200px;
+    height: 200px;
+    background-color: orange;
+    transition: transform 3s linear 0.5s;
+}
+
+.block_task3:hover{
+    transform: rotate(45deg);
+}
+
+.block_task4{
+    position: relative;
+    top: 10px;
+    left: 250px;
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    transition: transform 2s ease-out;
+}
+
+.block_task4:hover{
+    transform: skewX(65deg);
+}
+
+.task5{
+    position: relative;
+    width: 500px;
+    height: 200px;
+    border: 3px solid black;
+}
+
+.block_task5_1{
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: pink;
+    animation: task5_first_circle 6s 3; 
+}
+
+@keyframes task5_first_circle{
+    0%{
+        bottom: 0px;
+        right: 225px;
+        background-color: pink;
+    }
+    15% {
+        bottom: 0px;
+        right: 0px;
+        background-color: pink;
+    }
+    30% {
+        bottom: 75px;
+        right: 0px;
+        background-color: pink;
+    }
+    45% {
+        bottom: 75px;
+        right: 200px;
+        background-color: pink;
+    }
+    50%{
+        background-color: purple;
+    }
+    60% {
+        bottom: 75px;
+        right: 0px;
+        background-color: purple;
+    }
+    75%{
+        bottom: 150px;
+        right: 0px;
+        background-color: purple;
+    }
+    80%{
+        bottom: 150px;
+        right: 200px;
+        background-color: purple;
+    }
+    85%{
+        bottom: 150px;
+        right: 0px;
+        background-color: purple;
+    }
+    90%{
+        bottom: 0px;
+        right: 0px;
+        background-color: purple;
+    }
+    100%{
+        bottom: 0px;
+        right: 225px;
+        background-color: purple;
+    }
+}
+
+.block_task5_2{
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: purple;
+    animation: task5_second_circle 6s 3; 
+}
+
+@keyframes task5_second_circle{
+    0%{
+        bottom: 0px;
+        left: 225px;
+        background-color: purple;
+    }
+    15% {
+        bottom: 0px;
+        left: 0px;
+        background-color: purple;
+    }
+    30% {
+        bottom: 75px;
+        left: 0px;
+        background-color: purple;
+    }
+    45% {
+        bottom: 75px;
+        left: 200px;
+        background-color: purple;
+    }
+    50%{
+        background-color: pink;
+    }
+    60% {
+        bottom: 75px;
+        left: 0px;
+        background-color: pink;
+    }
+    75% {
+        bottom: 150px;
+        left: 0px;
+        background-color: pink;
+    }
+    80% {
+        bottom: 150px;
+        left: 200px;
+        background-color: pink;
+    }
+    85% {
+        bottom: 150px;
+        left: 0px;
+        background-color: pink;
+    }
+    90% {
+        bottom: 0px;
+        left: 0px;
+        background-color: pink;
+    }
+    100% {
+        bottom: 0px;
+        left: 225px;
+        background-color: pink;
+    }
+}
+
+.task6{
+    position: relative;
+    width: 700px;
+    height: 700px;
+    border: 3px solid black;
+}
+
+.block_task6_1{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    animation: task6_firtst_animation 12s 3;
+}
+
+@keyframes task6_firtst_animation{
+    0%     { left: 0;      top: 0;      background-color: green; }
+    12.5%  { left: 300px;  top: 0;      background-color: green; }
+    12.51% { left: 300px;  top: 0;      background-color: blue;  }
+    25%    { left: 600px;  top: 0;      background-color: blue;  }
+    37.5%  { left: 600px;  top: 300px;  background-color: blue;  }
+    50%    { left: 600px;  top: 600px;  background-color: blue;  }
+    62.5%  { left: 300px;  top: 600px;  background-color: blue;  }
+    62.51% { left: 300px;  top: 600px;  background-color: green; }
+    75%    { left: 0;      top: 600px;  background-color: green; }
+    87.5%  { left: 0;      top: 300px;  background-color: green; }
+    100%   { left: 0;      top: 0;      background-color: green; }
+}
+
+.block_task6_2{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    animation: task6_second_animation 12s 3;
+}
+
+@keyframes task6_second_animation{
+    0%     { 
+        left: 600px;  
+        top: 0;      
+        background-color: blue;  
+    }
+    12.5%  { 
+        left: 300px;  
+        top: 0;      
+        background-color: blue;  
+    }
+    25%    { 
+        left: 0;      
+        top: 0;      
+        background-color: green; 
+    }
+    12.51% { 
+        left: 300px;  
+        top: 0;      
+        background-color: green; 
+    }
+    37.5%  { 
+        left: 0;      
+        top: 300px;  
+        background-color: green; 
+    }
+    50%    { 
+        left: 0;      
+        top: 600px;  
+        background-color: green; 
+    }
+    62.5%  { 
+        left: 300px;  
+        top: 600px;  
+        background-color: green; 
+    }
+    62.51% { 
+        left: 300px;  
+        top: 600px;  
+        background-color: blue;  
+    }
+    75%    { 
+        left: 600px;  
+        top: 600px;  
+        background-color: blue;  
+    }
+    87.5%  { 
+        left: 600px;  
+        top: 300px;  
+        background-color: blue;  
+    }
+    100%   { 
+        left: 600px;  
+        top: 0;      
+        background-color: blue;  
+    }
+}
